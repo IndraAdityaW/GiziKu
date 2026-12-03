@@ -1,0 +1,25 @@
+Letakkan foto makanan di folder ini dengan nama persis seperti berikut (format .jpg, disarankan persegi 400x400 px, di bawah 150 KB):
+
+nasi.jpg
+kentang.jpg
+roti.jpg
+bayam.jpg
+wortel.jpg
+brokoli.jpg
+jeruk.jpg
+pisang.jpg
+semangka.jpg
+telur.jpg
+ikan.jpg
+ayam.jpg
+gorengan.jpg
+permen.jpg
+karbohidrat.jpg
+protein.jpg
+lemak.jpg
+vitamin.jpg
+mineral.jpg
+air.jpg
+
+Jika file belum ada, website otomatis menampilkan emoji.
+Catat sumber dan lisensi tiap foto di Dokumen 3 (Bahan). Gunakan foto sendiri atau foto berlisensi bebas (mis. Pexels atau Unsplash, cek syarat tiap foto).
